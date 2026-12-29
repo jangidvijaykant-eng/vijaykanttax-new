@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="120" viewBox="0 0 520 120" role="img" aria-labelledby="title desc">
+<title id="title">VijayKant Tax and Accounting</title>
+<desc id="desc">VK monogram with an upward finance chart and VijayKant Tax and Accounting wordmark.</desc>
+<defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1447e6"/><stop offset="1" stop-color="#0f2f78"/></linearGradient><linearGradient id="teal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0ea5a4"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs>
+<g transform="translate(8 9)">
+  <path d="M8 81 C18 39 44 17 83 13" fill="none" stroke="url(#teal)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M28 25 L53 88 L78 25" fill="none" stroke="url(#blue)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 87 L101 29 L118 29 L91 87" fill="none" stroke="#1447e6" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="83" y="13" width="8" height="15" rx="2" fill="#14b8a6"/><rect x="96" y="5" width="8" height="23" rx="2" fill="#14b8a6"/><rect x="109" y="0" width="8" height="28" rx="2" fill="#14b8a6"/>
+  <path d="M16 98 H119" stroke="#0ea5a4" stroke-width="3" stroke-linecap="round"/>
+</g>
+<path d="M145 17 V103" stroke="#0ea5a4" stroke-width="2"/>
+<text x="168" y="63" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="800" letter-spacing="-1.5" fill="#0f2354">VijayKant</text>
+<rect x="169" y="75" width="292" height="29" rx="6" fill="#1447e6"/>
+<text x="315" y="95" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2.1" text-anchor="middle" fill="#ffffff">TAX &amp; ACCOUNTING</text>
+</svg>
