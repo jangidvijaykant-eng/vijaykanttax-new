@@ -315,6 +315,125 @@ body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--white);color:va
   .nav-links .nl{display:none;}
   .footer{flex-direction:column;text-align:center;}
 }
+
+/* ═══ POLISHED HEADER, ABOUT LIST & FOOTER ═══ */
+.nav{
+  height:76px;
+  padding:0 5.5%;
+  background:rgba(255,255,255,.97);
+  border-bottom:1px solid rgba(20,71,230,.10);
+  box-shadow:0 5px 24px rgba(15,35,84,.055);
+}
+.nav-logo{display:flex;align-items:center;min-width:210px;}
+.nav-logo img{width:224px;height:auto;max-height:58px;object-fit:contain;}
+.nav-links{gap:.38rem;}
+.nl{
+  position:relative;
+  padding:.62rem .95rem;
+  border-radius:9px;
+  font-size:.88rem;
+  font-weight:600;
+  transition:color .2s ease,background .2s ease,transform .2s ease;
+}
+.nl:hover{background:#edf4ff;color:var(--blue);transform:translateY(-1px);}
+.nl::after{
+  content:"";position:absolute;left:18%;right:18%;bottom:5px;height:2px;
+  border-radius:2px;background:var(--blue);transform:scaleX(0);transition:transform .2s ease;
+}
+.nl:hover::after{transform:scaleX(1);}
+.nav .nb-s{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  margin-left:.35rem;padding:.72rem 1.2rem;border-radius:10px;
+  background:linear-gradient(135deg,#16a765,#22c978)!important;
+  color:#fff!important;box-shadow:0 6px 18px rgba(22,167,101,.22);
+}
+.nav .nb-s:hover{background:linear-gradient(135deg,#118b52,#16a765)!important;box-shadow:0 9px 22px rgba(22,167,101,.28);transform:translateY(-2px);}
+.at-list{gap:.82rem;margin:1.25rem 0;}
+.at-list li{
+  display:flex;align-items:flex-start;gap:.78rem;
+  font-size:.91rem;line-height:1.55;color:var(--text2);
+}
+.at-chk{
+  width:22px;height:22px;min-width:22px;flex:0 0 22px;
+  margin-top:0;background:linear-gradient(135deg,#1d4ed8,#3979f6);
+  border:2px solid #dbeafe;box-shadow:0 2px 7px rgba(20,71,230,.16);
+  font-size:.68rem;font-weight:800;
+}
+.footer{
+  display:block;position:relative;overflow:hidden;
+  padding:0;background:linear-gradient(135deg,#07152f 0%,#0c2147 55%,#102d5c 100%);
+  color:#fff;
+}
+.footer::before{
+  content:"";position:absolute;top:-170px;right:-90px;width:420px;height:420px;
+  border-radius:50%;border:1px solid rgba(147,197,253,.12);
+  box-shadow:0 0 0 38px rgba(147,197,253,.025),0 0 0 78px rgba(147,197,253,.02);
+  pointer-events:none;
+}
+.footer-main{
+  position:relative;z-index:1;max-width:1320px;margin:0 auto;
+  padding:3.4rem 6% 2.8rem;
+  display:grid;grid-template-columns:1.45fr .8fr 1.1fr;gap:3rem;
+}
+.footer-logo-link{display:inline-flex;align-items:center;padding:.45rem .7rem;background:#fff;border-radius:10px;}
+.footer-logo-link img{display:block;width:218px;height:auto;max-height:54px;object-fit:contain;}
+.footer-tagline{max-width:390px;margin:1.15rem 0 1.2rem;color:#c1cde0;font-size:.86rem;line-height:1.8;}
+.footer-wa{
+  display:inline-flex;align-items:center;gap:.55rem;padding:.68rem 1rem;
+  border:1px solid rgba(74,222,128,.35);border-radius:9px;
+  color:#b8f7d0;text-decoration:none;font-size:.82rem;font-weight:700;
+  background:rgba(34,197,94,.09);transition:all .2s ease;
+}
+.footer-wa:hover{background:rgba(34,197,94,.17);transform:translateY(-2px);}
+.footer-wa span{font-size:1rem;}
+.footer-col{display:flex;flex-direction:column;align-items:flex-start;gap:.78rem;}
+.footer-col h3{font-size:.95rem;font-weight:800;color:#fff;margin:.25rem 0 .55rem;letter-spacing:.2px;}
+.footer-col h3::after{content:"";display:block;width:32px;height:3px;border-radius:2px;background:#36c98b;margin-top:.65rem;}
+.footer-col>a,.footer-address{
+  display:flex;align-items:flex-start;gap:.65rem;
+  color:#c1cde0;text-decoration:none;font-size:.82rem;line-height:1.6;
+  transition:color .2s ease;
+}
+.footer-col>a:hover{color:#fff;}
+.footer-contact>a{overflow-wrap:anywhere;}
+.footer-icon{width:19px;flex:0 0 19px;color:#66d7ac;font-size:1rem;font-weight:700;}
+.footer-hours{margin:.15rem 0 0 1.7rem;color:#91a5c4;font-size:.74rem;}
+.footer-bottom{
+  position:relative;z-index:1;border-top:1px solid rgba(203,213,225,.13);
+  max-width:1320px;margin:0 auto;padding:1.15rem 6%;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.f-copy{font-size:.74rem;color:#9aacc6;line-height:1.6;}
+.footer-legal{display:flex;gap:1.25rem;}
+.footer-legal button{
+  background:none;border:0;padding:0;color:#aebed5;font:inherit;
+  font-size:.74rem;cursor:pointer;transition:color .2s ease;
+}
+.footer-legal button:hover{color:#fff;text-decoration:underline;}
+@media(max-width:960px){
+  .nav{padding:0 3%;height:72px;}
+  .nav-logo{min-width:165px;}
+  .nav-logo img{width:180px;}
+  .nav-links{gap:.08rem;}
+  .nav-links .nl{display:inline-flex;padding:.48rem .48rem;font-size:.78rem;}
+  .nav .nb-s{padding:.58rem .72rem;font-size:.78rem;margin-left:.12rem;}
+  .footer-main{grid-template-columns:1.2fr .8fr;gap:2.2rem;}
+  .footer-contact{grid-column:1/-1;}
+}
+@media(max-width:620px){
+  .nav{height:auto;min-height:92px;padding:.55rem 4%;display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;}
+  .nav-logo{width:100%;justify-content:center;min-width:0;}
+  .nav-logo img{width:178px;max-height:42px;}
+  .nav-links{width:100%;justify-content:center;flex-wrap:wrap;gap:.12rem;}
+  .nav-links .nl{display:inline-flex;padding:.38rem .48rem;font-size:.74rem;}
+  .nav .nb-s{padding:.45rem .7rem;font-size:.73rem;}
+  .hero{padding-top:112px;}
+  .footer-main{grid-template-columns:1fr;gap:2rem;padding:2.5rem 7% 2rem;}
+  .footer-contact{grid-column:auto;}
+  .footer-bottom{padding:1rem 7%;justify-content:center;text-align:center;}
+  .footer-legal{justify-content:center;}
+}
+
 </style>
 </head>
 <body>
@@ -566,11 +685,6 @@ body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--white);color:va
     <div class="bc" onclick="openBlog(4)"><div class="bc-img bi5"><span>🍽️</span><span class="bc-badge">FSSAI</span></div><div class="bc-body"><div class="bc-meta"><span>Vijay Kant</span><span class="bdot"></span><span>29 Dec 2026</span><span class="bdot"></span><span>3 min read</span></div><div class="bc-t">FSSAI Registration and Licence: Basic Record-Keeping</div><div class="bc-ex">Understand the importance of the correct registration or licence category and keeping business details current.</div><div class="bc-link">Read Article →</div></div></div>
     <div class="bc" onclick="openBlog(5)"><div class="bc-img bi6"><span>📊</span><span class="bc-badge">Accounting</span></div><div class="bc-body"><div class="bc-meta"><span>Vijay Kant</span><span class="bdot"></span><span>29 Dec 2026</span><span class="bdot"></span><span>4 min read</span></div><div class="bc-t">Year-End Accounts Closing: A Practical Checklist</div><div class="bc-ex">Review bank balances, ledgers, inventory, receivables, payables and supporting documents before closing books.</div><div class="bc-link">Read Article →</div></div></div>
   </div>
-  <div class="blog-cta rev">
-    <h3>Have a Tax Question?</h3>
-    <p>Get a consultation about GST, income tax, TDS or accounting requirements.</p>
-    <a href="https://wa.me/919461437143" class="btn-p" target="_blank" rel="noopener noreferrer" style="display:inline-flex;">💬 WhatsApp Us Now</a>
-  </div>
 </section>
 
 <!-- CONTACT -->
@@ -680,17 +794,34 @@ body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--white);color:va
 </div>
 
 <footer class="footer">
-  <div>
-    <div class="f-logo">
-      <img src="logo.svg" alt="VijayKant Tax & Accounting" width="185" height="48" style="display:block;max-width:100%;height:auto;filter:brightness(0) invert(1);">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <a class="footer-logo-link" href="#top" aria-label="VijayKant Tax home">
+        <img src="logo.svg" alt="VijayKant Tax &amp; Accounting" width="230" height="54">
+      </a>
+      <p class="footer-tagline">Practical tax, GST and accounting support for individuals, professionals and businesses across India.</p>
+      <a class="footer-wa" href="https://wa.me/919461437143" target="_blank" rel="noopener noreferrer">WhatsApp for Assistance <span>↗</span></a>
     </div>
-    <div class="f-info">86, Salawas Road, Jodhpur, Rajasthan &nbsp;|&nbsp; +91 9461437143 &nbsp;|&nbsp; jangidvijaykant@gmail.com</div>
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <a href="#about">About Us</a>
+      <a href="#services">Our Services</a>
+      <a href="#blog">Tax &amp; Accounting Blog</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+    <div class="footer-col footer-contact">
+      <h3>Get in Touch</h3>
+      <a href="tel:+919461437143"><span class="footer-icon">☎</span><span>+91 9461437143</span></a>
+      <a href="mailto:jangidvijaykant@gmail.com"><span class="footer-icon">✉</span><span>jangidvijaykant@gmail.com</span></a>
+      <div class="footer-address"><span class="footer-icon">⌖</span><span>86, Salawas Road, Jodhpur, Rajasthan, India</span></div>
+      <div class="footer-hours">Monday – Saturday · 9:00 AM – 7:00 PM</div>
+    </div>
   </div>
-  <div style="display:flex;flex-direction:column;align-items:flex-end;gap:0.4rem;">
+  <div class="footer-bottom">
     <div class="f-copy">© 2026 Vijay Kant Accounting &amp; Tax Services. All rights reserved.</div>
-    <div style="display:flex;gap:1rem;">
-      <button onclick="document.getElementById('pp-modal').style.display='flex';document.body.style.overflow='hidden';" style="background:none;border:none;color:rgba(255,255,255,0.4);font-size:0.72rem;cursor:pointer;text-decoration:underline;padding:0;">Privacy Policy</button>
-      <button onclick="document.getElementById('tc-modal').style.display='flex';document.body.style.overflow='hidden';" style="background:none;border:none;color:rgba(255,255,255,0.4);font-size:0.72rem;cursor:pointer;text-decoration:underline;padding:0;">Terms &amp; Conditions</button>
+    <div class="footer-legal">
+      <button onclick="document.getElementById('pp-modal').style.display='flex';document.body.style.overflow='hidden';">Privacy Policy</button>
+      <button onclick="document.getElementById('tc-modal').style.display='flex';document.body.style.overflow='hidden';">Terms &amp; Conditions</button>
     </div>
   </div>
 </footer>
