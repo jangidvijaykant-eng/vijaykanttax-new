@@ -1154,7 +1154,9 @@ document.getElementById('svc-modal').addEventListener('click', function(e){
 function prefillServiceEnquiry(){
   const title=document.getElementById('svc-modal-title').textContent.trim();
   const select=document.getElementById('contact-service');
-  const match=Array.from(select.options).find(option=>option.textContent.trim()===title);
+  const aliases={'GST Registration & Returns':'GST Registration / Returns','PAN Card Services':'PAN Card','Project Report & Loan File':'Project Report / Loan File'};
+  const wanted=aliases[title]||title;
+  const match=Array.from(select.options).find(option=>option.textContent.trim()===wanted);
   if(match) select.value=match.value;
   closeSvc();
 }
